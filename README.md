@@ -13,4 +13,4 @@ Warranty: 1 year on the lighting and the sign. Programme: 12 days production + 5
 
 Sheets: 01 cover · 02 overview · 03 front elevation · 04 section A-A and details · 05 lighting plan · 06 logo and lettering · 07 materials · 08 lighting design · 09 renders · 10 dimensions and notes.
 
-Drawings are SVG built from the SketchUp model `FINAL1.skp`; fabrication follows Super Sign quotation No. 132 (7 Dec 2026). Letter depth follows the quotation (4 cm); the model still shows 50 mm. Renders are in `renders/` (Enscape, 7 Dec 2026). Rev C (stainless-steel letters) and Rev B (Plan 1 / Plan 2) are superseded and remain in the git history.
+Drawings are SVG built from the SketchUp model `FINAL1.skp`; fabrication follows Super Sign quotation No. 132 (7 Dec 2026). Letter depth follows the quotation (4 cm); the model still shows 50 mm. Renders are in `renders/` (Enscape, 7 Dec 2026); the cover plays `renders/rev-d-cover.mp4` (10 s, installation to night view), with the dusk render as its still image. Rev C (stainless-steel letters) and Rev B (Plan 1 / Plan 2) are superseded and remain in the git history.
