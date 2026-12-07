@@ -4,10 +4,13 @@ Open `index.html` (served via GitHub Pages). English by default; switch to 中�
 
 Rev D keeps the existing structure, grey granite and gold finials as they are and adds, on the front and rear faces alike:
 
-- logo and lettering in 50 mm painted metal box letters: metal returns, anti-rust primer and industrial spray paint, logo face UV-printed. The letters do not light up and have no trim cap or outline; the returns are painted the same colour as the face;
+- logo and lettering in 40 mm painted metal box letters: metal returns, anti-rust primer and industrial spray paint, logo face UV-printed. The letters do not light up and have no trim cap or outline; the returns are painted the same colour as the face;
+- a genuine marble backing 1,750 × 8,000, front-mounted; the existing stone is polished, cleaned and given a clear gloss coat;
 - a 2700 K LED wall-washer hidden under the granite cap (L1), 8.05 m per face;
 - three 200 W waterproof spotlights per face (L2) and two wing spotlights (L3).
 
+Warranty: 1 year on the lighting and the sign. Programme: 12 days production + 5 days installation.
+
 Sheets: 01 cover · 02 overview · 03 front elevation · 04 section A-A and details · 05 lighting plan · 06 logo and lettering · 07 materials · 08 lighting design · 09 renders · 10 dimensions and notes.
 
-Drawings are SVG built from the SketchUp model `FINAL1.skp`; fabrication follows Super Sign quotation No. 132 (7 Dec 2026). Where they differ (letter depth: 50 mm in the model, 4 cm in the quotation) the drawings follow the model and the page asks for confirmation. Renders are in `renders/` (Enscape, 7 Dec 2026). Rev C (stainless-steel letters) and Rev B (Plan 1 / Plan 2) are superseded and remain in the git history.
+Drawings are SVG built from the SketchUp model `FINAL1.skp`; fabrication follows Super Sign quotation No. 132 (7 Dec 2026). Letter depth follows the quotation (4 cm); the model still shows 50 mm. Renders are in `renders/` (Enscape, 7 Dec 2026). Rev C (stainless-steel letters) and Rev B (Plan 1 / Plan 2) are superseded and remain in the git history.
