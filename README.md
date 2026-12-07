@@ -1,6 +1,6 @@
 # DSV Gate Signage – Granite Monument (Rev D, 7 Dec 2026)
 
-Open `index.html` (served via GitHub Pages). English by default; switch to 中文 with the button at the top, or open `index.html?lang=zh`. Print with **Print A3** (A3 landscape, one sheet per page). The **Quotation / 报价单 / ໃບລາຄາ** buttons open Super Sign quotation No. 132 (`quotation/`, PDF in English, Chinese and Lao).
+Open `index.html` (served via GitHub Pages). English by default; switch to 中文 or ລາວ with the buttons at the top, or open `index.html?lang=zh` / `index.html?lang=lo`. Print with **Print A3** (A3 landscape, one sheet per page). The **Quotation / 报价单 / ໃບລາຄາ** buttons open Super Sign quotation No. 132 (`quotation/`, PDF in English, Chinese and Lao).
 
 Rev D keeps the existing structure, grey granite and gold finials as they are and adds, on the front and rear faces alike:
 
